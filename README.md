@@ -1,3 +1,7 @@
+## Set Up Instructions
+# pip install -r requirements.txt
+# python .\main.py console
+
 ## main.py — Block-by-block explanation
 
 ### Module docstring and imports
@@ -79,3 +83,4 @@
 
 Optional, used if you integrate token generation (`token_api.py`):
 - **`LIVEKIT_API_KEY`**, **`LIVEKIT_API_SECRET`**: Used by the token API to mint access tokens for rooms.
+
